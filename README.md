@@ -1,18 +1,57 @@
-# 💫 About Me:
-🔭### Hi there, I'm Noor Fatima 👋<br><br>**Information Engineering Technology Student | Frontend & UI/UX Developer | AI & ML Enthusiast**<br><br>I build intuitive, AI-powered web applications that bridge intelligent backend models with clean, responsive user interfaces.<br><br>- 🔭 **Currently Engineering:** An **AI-Based Visual Product Search and Retrieval System** for e-commerce platforms, combining computer vision with modern web architecture.<br>- 🌱 **Deepening Expertise In:** Machine Learning, Data Mining, Python, React.js, and End-to-End AI Integration.<br>- 👯 **Open to Collaborating On:** Applied AI/ML research, Python-driven backend systems, and full-stack web applications.<br>- 🤝 **Seeking Mentorship & Insights On:** Scalable ML model deployment, vector search optimization, and production-grade AI web integration.<br>- 💬 **Ask Me About:** React.js, Frontend Architecture, UI/UX Design, Python, and building practical AI/ML prototypes.<br>- ⚡ **Beyond the Terminal:** I thrive on turning raw concepts into functional builds—learning best by shipping real projects—fuelled by good coffee, sketching, and novels.
+## Delivery pipeline
 
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=noorfatima158"><img src="https://www.gitskins.com/api/section/hero?username=noorfatima158&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236485799%3Fu%3D9127056903ced986c14665bcbb9f23f708265cbc%26v%3D4" alt="noorfatima158 hero visual" /></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ noor-fatima-0b67bb422) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:noorfatima15158@gmail.com) 
+**noorfatima158** · Frontend or full-stack engineer
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=noorfatima158&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=noorfatima158&theme=midnight-purple&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=noorfatima158&theme=midnight-purple&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Operating principles
 
----
-[![](https://komarev.com/ghpvc/?username=noorfatima158&icon=0&color=0)](https://visitcount.itsvg.in)
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 8
+COMMUNITY   = 0 followers</code></pre>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Building useful things and learning in public.
+
+## Uptime in motion
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=noorfatima158&theme=github-dark" alt="noorfatima158 contribution activity" />
+</p>
+
+## Service signals
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=noorfatima158&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236485799%3Fu%3D9127056903ced986c14665bcbb9f23f708265cbc%26v%3D4" alt="noorfatima158 stats visual" />
+</p>
+
+<p><code>18 contributions</code> · <code>1 day streak</code></p>
+
+## Infrastructure shipped
+
+- **[noorfatima158](https://github.com/noorfatima158/noorfatima158)** — Featured public work · ⭐ 0
+- **[Cinema-Backup-Disaster-Recovery](https://github.com/noorfatima158/Cinema-Backup-Disaster-Recovery)** — Featured public work · ⭐ 0
+- **[backend](https://github.com/noorfatima158/backend)** — Featured public work · ⭐ 0
+- **[koffeely-website](https://github.com/noorfatima158/koffeely-website)** — Featured public work · ⭐ 0
+- **[orvelia-product-catalog](https://github.com/noorfatima158/orvelia-product-catalog)** — Featured public work · ⭐ 0
+- **[pbl_assignment](https://github.com/noorfatima158/pbl_assignment)** — Featured public work · ⭐ 0
+
+## Platform toolkit
+
+<p><code>noorfatima158@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=noorfatima158&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236485799%3Fu%3D9127056903ced986c14665bcbb9f23f708265cbc%26v%3D4" alt="noorfatima158 stack visual" />
+</p>
+
+## Keep it moving
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=noorfatima158&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236485799%3Fu%3D9127056903ced986c14665bcbb9f23f708265cbc%26v%3D4" alt="noorfatima158 social visual" />
+</p>
+
+<a href="https://github.com/noorfatima158">GitHub</a>
+
+<p align="center"><sub>noorfatima158 · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-s4kg">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/Ezz08">@Ezz08</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=noorfatima158">GitSkins</a></sub></p>
