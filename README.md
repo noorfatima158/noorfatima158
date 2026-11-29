@@ -88,6 +88,10 @@ Engineering end-to-end intelligent systems—bridging machine learning models, d
   <img src="https://www.gitskins.com/api/section/social?username=noorfatima158&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236485799%3Fu%3D9127056903ced986c14665bcbb9f23f708265cbc%26v%3D4" alt="noorfatima158 social visual" />
 </p>
 
-<a href="https://github.com/noorfatima158">GitHub</a>
+<p align="center">
+  <a href="https://linkedin.com/in/your-linkedin-username"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://github.com/noorfatima158"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 <p align="center"><sub>noorfatima158 · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-s4kg">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/Ezz08">@Ezz08</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=noorfatima158">GitSkins</a></sub></p>
