@@ -94,4 +94,4 @@ Engineering end-to-end intelligent systems—bridging machine learning models, d
   <a href="https://github.com/noorfatima158"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<p align="center"><sub>noorfatima158 · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-s4kg">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/Ezz08">@Ezz08</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=noorfatima158">GitSkins</a></sub></p>
+
