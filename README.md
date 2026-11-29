@@ -41,10 +41,42 @@ Engineering end-to-end intelligent systems—bridging machine learning models, d
 
 ## Platform toolkit
 
-<p><code>noorfatima158@github:~$ toolbox --list</code></p>
+<p><code>noorfatima158@github:~$ toolbox --list --detailed</code></p>
 
-<pre><code>AI_ML      = Python, Machine Learning, Computer Vision, Data Mining, Vector Retrieval
-FULL_STACK = React.js, Next.js, JavaScript, Node.js, HTML5, CSS3, Tailwind CSS</code></pre>
+**AI, Machine Learning & Data Science**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Machine_Learning-161B22?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/PyTorch-161B22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-161B22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/OpenCV-161B22?style=for-the-badge&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=150458" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=013243" alt="NumPy" />
+</p>
+
+**Full-Stack Web & Backend Development**
+
+<p>
+  <img src="https://img.shields.io/badge/React.js-161B22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
+  <img src="https://img.shields.io/badge/Next.js-161B22?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Django-161B22?style=for-the-badge&logo=django&logoColor=092E20" alt="Django" />
+  <img src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC" alt="Tailwind CSS" />
+</p>
+
+**Databases, DevOps & Infrastructure**
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/VirtualBox-161B22?style=for-the-badge&logo=virtualbox&logoColor=183A61" alt="VirtualBox" />
+</p>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=noorfatima158&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236485799%3Fu%3D9127056903ced986c14665bcbb9f23f708265cbc%26v%3D4" alt="noorfatima158 stack visual" />
